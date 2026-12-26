@@ -1,5 +1,3 @@
-<br>
-
 ---
 
 <div align="center">
@@ -24,5 +22,3 @@ to keep this primary profile dedicated to core projects.
 </div>
 
 ---
-
-<br>
