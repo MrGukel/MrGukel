@@ -1,16 +1,28 @@
-## Hi there 👋
+<br>
 
-<!--
-**MrGukel/MrGukel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/SyntheticOnyx">
+  <img src="./assets/github_avatar.png" width="56" height="56" alt="Secondary Account" />
+</a>
+
+**HOBBY &amp; EXPERIMENTAL SANDBOX**
+
+Casual 2D game prototypes, personal utilities, and experimental builds are hosted separately on <a href="https://github.com/SyntheticOnyx"><strong>@SyntheticOnyx</strong></a><br>
+to keep this primary profile dedicated to core projects.
+
+<table>
+  <tr>
+    <td align="center" width="130">
+      <a href="https://github.com/SyntheticOnyx"><strong>Visit Profile</strong></a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<br>
